@@ -1,4 +1,4 @@
-﻿# Team-Nexus
+# Team-Nexus
 # Sanket - Community Issue Reporting Platform
 
 **📺 Video Demo**: https://drive.google.com/file/d/1dSckmA7L9jk7Mi8yuiNkYuucIlfMpUNy/view  
@@ -441,3 +441,12 @@ For support, please contact the development team or open an issue in the reposit
 
 **Built with ❤️ by Team Nexus**
 
+## Built at HackDay Butwal
+
+Sanket was built at HackDay Butwal in January 2026. It won **3rd Prize**.
+
+- [Sanket on Butwal Hacks](https://app.butwalhacks.com/projects/9c5a8319-3900-4f1f-9be2-84c64f52344d)
+- [Team page](https://app.butwalhacks.com/teams/cc5ddb10-eba9-411e-81e9-9b051c427327)
+- [Sanket on Devpost](https://devpost.com/software/sanket-vtan45)
+- [HackDay Butwal](https://www.butwalhacks.com/events/hackday-butwal), the event
+- [Butwal Hacks](https://www.butwalhacks.com), the student community that ran it
